@@ -1,0 +1,11 @@
+@charset "UTF-8";
+
+.form-item {
+	display: block;
+	padding-bottom: 5px;
+	align-items: center;
+}
+
+#message-label, textarea {
+	vertical-align: middle;
+}
